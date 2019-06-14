@@ -16,5 +16,9 @@ TabBar的四个模块，首页，互助，健康，我的 分别在Home，Certif
 ``` objectC
  [self filterProdcutData:array]
 ```
+#### 支付流程
+产品支付包含两部分，卡支付以及附加服务支付。AidProductPayViewController为卡支付（标准版），AttachProductPayViewController为附加服务支付（全民药神，住院应急金）
+
+
 
 
